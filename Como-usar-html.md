@@ -1,15 +1,15 @@
 # Negrito:
-```<b>Negrito</b>```<br>
-Retornará:<br>
-<b>Negrito</b>
-<i>Itálico</i>
-<code>Monoespaçado</code>
-<strike>Tachado</strike>
-<u>Sublinhado</u>
-<cite>Citação</cite>
-<kbd>Botão de Teclado</kbd>
-Crescer a <big>Palavra</big>
-<q>Texto entre Aspas</q>
-<samp>Normas</samp>
-<tt>Determinações</tt>
-<figure>Alguma coisa</figure>
+```<b>Negrito</b>```
+<br>Retornará:<br>
+<b>Negrito</b><br>
+<i>Itálico</i><br>
+<code>Monoespaçado</code><br>
+<strike>Tachado</strike><br>
+<u>Sublinhado</u><br>
+<cite>Citação</cite><br>
+<kbd>Botão de Teclado</kbd><br>
+Crescer a <big>Palavra</big><br>
+<q>Texto entre Aspas</q><br>
+<samp>Normas</samp><br>
+<tt>Determinações</tt><br>
+<figure>Alguma coisa</figure><br>
